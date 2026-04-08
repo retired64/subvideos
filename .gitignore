@@ -1,1 +1,4 @@
 api_key.txt
+.groq_api_key
+.subtitulos_cache/
+tests/__pycache__/
